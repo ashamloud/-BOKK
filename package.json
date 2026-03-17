@@ -1,0 +1,16 @@
+{
+  "name": "bokk-vitrine-html",
+  "version": "1.0.0",
+  "description": "BOKK Vitrine HTML Version",
+  "main": "index.html",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/output.css",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

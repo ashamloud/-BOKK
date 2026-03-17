@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité Globale | BOKK</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#11131c',
+                        accent: '#7EB89A',
+                        success: '#22c55e',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        .glass-nav {
+            background: rgba(17, 19, 28, 0.9);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans text-gray-300 bg-[#0b0c10] overflow-x-hidden selection:bg-accent selection:text-white">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4 glass-nav top-0 shadow-sm text-white">
+        <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-3 h-3 rounded-full bg-white shadow-[0_0_15px_rgba(255,255,255,0.8)]"></div>
+                <span class="font-outfit font-black text-2xl tracking-[4px] uppercase">
+                    BOKK
+                </span>
+            </a>
+            <div class="hidden md:flex items-center space-x-12 text-sm font-medium tracking-widest uppercase">
+                <a href="index.html" class="hover:text-accent transition-colors">Accueil</a>
+                <a href="contact.html" class="hover:text-accent transition-colors">Contact</a>
+            </div>
+            <div class="hidden md:flex items-center gap-4">
+                <button class="border border-white/30 text-white px-7 py-2.5 rounded-full font-bold text-sm tracking-wider uppercase hover:bg-white hover:text-primary transition-all">
+                    Explorer
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20 text-center relative overflow-hidden bg-[#0b0c10]">
+        <div class="absolute w-[600px] h-[600px] bg-accent/5 rounded-full blur-[120px] top-0 left-1/2 -translate-x-1/2 pointer-events-none"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <h1 class="font-outfit text-4xl md:text-5xl font-black text-white mb-6 tracking-tight">Charte de Confidentialité Globale</h1>
+            <p class="text-gray-400 font-light max-w-2xl mx-auto text-lg">La doctrine de protection des données pour l'ensemble de l'écosystème BOKK.</p>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-primary border border-white/10 rounded-[2.5rem] p-8 md:p-14 shadow-2xl relative overflow-hidden">
+                
+                <div class="absolute top-0 right-0 p-8 opacity-5">
+                    <i data-lucide="shield" class="w-64 h-64 text-white"></i>
+                </div>
+
+                <div class="prose prose-invert max-w-none text-gray-400 font-light space-y-12 relative z-10">
+                    
+                    <div>
+                        <h2 class="text-2xl font-outfit font-black text-white mb-4 flex items-center gap-3"><i data-lucide="layers" class="w-6 h-6 text-accent"></i> 1. L'Identité Unique BOKK</h2>
+                        <p class="mb-4 leading-relaxed">
+                            L'écosystème BOKK repose sur le principe de l'identité unique. En créant un compte sur un service (par exemple TerangaJob), vous accédez à l'ensemble du réseau (TerangaImmo, TerangaLearn, etc.). 
+                            Vos données (Nom, Prénom, Numéro de téléphone) sont centralisées en toute sécurité au cœur de notre infrastructure.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-outfit font-black text-white mb-4 flex items-center gap-3"><i data-lucide="lock" class="w-6 h-6 text-accent"></i> 2. Transparence absolue</h2>
+                        <p class="mb-4 leading-relaxed">
+                            Nous ne vendons, ne louons, et n'échangeons aucune de vos données personnelles à des courtiers en données ou des tiers étrangers. Vos informations sont exclusivement utilisées pour faciliter vos interactions (paiements Wave, Orange Money, mise en relation) au sein du réseau BOKK au Sénégal.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-outfit font-black text-white mb-4 flex items-center gap-3"><i data-lucide="server" class="w-6 h-6 text-accent"></i> 3. Cloisonnement des données</h2>
+                        <p class="mb-4 leading-relaxed">
+                            Bien que le profil soit unique, les données spécifiques (fichiers IA sur TerangaForge, cours suivis sur TerangaLearn, transactions sur TerangaDeal) restent cloisonnées. 
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#0b0c10] pt-12 pb-8 mt-10">
+        <div class="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 font-medium">
+            <p>&copy; 2026 Écosystème BOKK. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
